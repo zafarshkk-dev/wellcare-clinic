@@ -1,0 +1,18 @@
+# Runtime database and local state
+clinic.db
+clinic.db-shm
+clinic.db-wal
+*.db
+
+# Python cache / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment and editor files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
